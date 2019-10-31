@@ -1,12 +1,11 @@
-# Information
 Official site: https://www.python.org/
 
-# Environments
+# Setup
 ## Python Online
 * https://repl.it/languages/python3
 
 ## Python in Linux
-Most Linux distributions include Python package. So, you can use it without install.
+Most Linux distributions are including Python package. So, you can use it without install.
 
 ## Python in Windows
 - Download from https://www.python.org/downloads/
@@ -30,5 +29,9 @@ print("{0} {1}!".format('Hello', 'World'))
 # Tips
 
 # Tools
+- Jupyter Notebook: https://jupyter.org/
+    - Playground: https://jupyter.org/try
 
 # References
+- Python documentation: https://docs.python.org/
+- PyPI(The Python Package Index): https://pypi.org
