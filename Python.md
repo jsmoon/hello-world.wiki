@@ -27,6 +27,14 @@ print("{0} {1}!".format('Hello', 'World'))
 ```
 
 # Tips
+## Multithreading safe
+- `time.sleep(seconds)`
+- dictionary needs to protect by Lock when you change key
+
+## Test capability
+- Iterable -- `getattr(v, '__iter__', None) is not None`
+
+## 
 
 # Tools
 - Jupyter Notebook: https://jupyter.org/

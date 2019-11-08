@@ -5,9 +5,9 @@ Official site: https://www.anaconda.com/
 ## In Windows
 - Download from https://www.anaconda.com/distribution/#download-section
 - Install and launch 'Anaconda Navigator'
-    - JupyterLab
+    - JupyterLab -- An extensible environment for interactive and reproducible computing
     - Jupyter Notebook
-    - Spyder
+    - Spyder -- Scientific PYthon Development EnviRonment
 
 # Tips
 
