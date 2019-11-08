@@ -15,24 +15,28 @@ Most Linux distributions are including Python package. So, you can use it withou
 
 # Examples
 ## Print Python version
-```{Python}
+```Python
 import sys
 print(sys.version)
 ```
 ## Print with formatted string
-```{Python}
-# comment
+```Python
 print("{0} {1}!".format('Hello', 'World'))
-# comment
 ```
 
 # Tips
-## Multithreading safe
-- `time.sleep(seconds)`
-- dictionary needs to protect by Lock when you change key
+## Cheetsheets
+- Python Cheatsheet!: https://www.pythoncheatsheet.org/
+- [Beginners Python Cheat Sheet](https://github.com/ehmatthes/pcc/releases/download/v1.0.0/beginners_python_cheat_sheet_pcc_all.pdf) in [Python Crash Course](https://github.com/ehmatthes/pcc)
+
+## Multithreading [S]afe and [U]nsafe
+- [S] `time.sleep(seconds)` does not affect to other threads
+- [S] `list`, `dictionary`, ... built-in objects in CPython -- see [GIL(Global Interpreter Lock)](https://docs.python.org/3/glossary.html#term-global-interpreter-lock).
+- [U] Changing key in `dictionary`
+- ...
 
 ## Test capability
-- Iterable -- `getattr(v, '__iter__', None) is not None`
+- Iterable -- `hasattr(v, '__iter__')`
 
 ## 
 
