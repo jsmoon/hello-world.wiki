@@ -48,7 +48,10 @@ export PS1=$PS1_PREFIX$_Blue'\t '$_NC'[${PWD#${PWD%/*/*/*}/}]'$_Green'$(my_git_p
 ```
 - For more information about bash color, see [tip_colors_and_formatting](https://misc.flogisoft.com/bash/tip_colors_and_formatting)
 
-## 
+## How to check a script is being sourced
+```bash
+[[ $_ != $0 ]] && echo "Script is being sourced" || echo "Script is a subshell"
+```
 
 # Tools
 ## shellcheck
