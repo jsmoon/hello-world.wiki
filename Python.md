@@ -1,5 +1,6 @@
 Official site: https://www.python.org/
 
+
 # Setup
 ## Python Online
 * https://repl.it/languages/python3
@@ -13,16 +14,25 @@ Most Linux distributions are including Python package. So, you can use it withou
 - Installation of Anaconda includes Python package
     - Recommended if you would go further with Python
 
-# Examples
-## Print Python version
-```Python
-import sys
-print(sys.version)
-```
-## Print with formatted string
-```Python
-print("{0} {1}!".format('Hello', 'World'))
-```
+
+# References
+- Python documentation: https://docs.python.org/
+- PyPI: https://pypi.org, The Python Package Index
+
+
+# Tools
+## IDE
+- Jupyter Notebook: https://jupyter.org/
+    - Playground: https://jupyter.org/try
+- PyCharm
+- Eclipse PyDev
+
+## Testing
+
+## Logging
+
+## Inspecting
+
 
 # Tips
 ## Cheetsheets
@@ -35,15 +45,19 @@ print("{0} {1}!".format('Hello', 'World'))
 - [U] Changing key in `dictionary`
 - ...
 
-## Test capability
+## Capability test
 - Iterable -- `hasattr(v, '__iter__')`
 
 ## 
 
-# Tools
-- Jupyter Notebook: https://jupyter.org/
-    - Playground: https://jupyter.org/try
 
-# References
-- Python documentation: https://docs.python.org/
-- PyPI(The Python Package Index): https://pypi.org
+# Examples
+## Print Python version
+```Python
+import sys
+print(sys.version)
+```
+## Print with formatted string
+```Python
+print("{0} {1}!".format('Hello', 'World'))
+```
