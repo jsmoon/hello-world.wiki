@@ -5,9 +5,9 @@ For each guide, please refer to the wiki pages on the right side.
 
 Each page will contain the following information basically.
 * how to set up the environment
-* basic examples
-* basic tips
 * useful tools
 * useful references
+* basic tips
+* basic examples
 
 Enjoy your activities!

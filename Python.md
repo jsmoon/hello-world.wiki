@@ -15,11 +15,6 @@ Most Linux distributions are including Python package. So, you can use it withou
     - Recommended if you would go further with Python
 
 
-# References
-- Python documentation: https://docs.python.org/
-- PyPI: https://pypi.org, The Python Package Index
-
-
 # Tools
 ## IDE
 - Jupyter Notebook: https://jupyter.org/
@@ -32,6 +27,11 @@ Most Linux distributions are including Python package. So, you can use it withou
 ## Logging
 
 ## Inspecting
+
+
+# References
+- Python documentation: https://docs.python.org/
+- PyPI: https://pypi.org, The Python Package Index
 
 
 # Tips

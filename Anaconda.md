@@ -9,7 +9,7 @@ Official site: https://www.anaconda.com/
     - Jupyter Notebook
     - Spyder -- Scientific PYthon Development EnviRonment
 
-# Tips
-
 # References
 - Anaconda Cloud: https://anaconda.org
+
+# Tips

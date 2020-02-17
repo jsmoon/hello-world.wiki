@@ -1,5 +1,6 @@
 Official site: https://www.gnu.org/software/bash/
 
+
 # Setup
 ## Bash Online
 * https://www.tutorialspoint.com/execute_bash_online.php -- can't set args
@@ -13,8 +14,14 @@ Bash is a default shell for most Linux distributions
 * Install MinGW (implies Bash)
 * Use WSL(Window Subsystem for Linux) -- actually run in Linux
 
-# Examples
-* [Hello World](../hello-world/bash/hello-world.sh)
+
+# Tools
+## shellcheck
+
+
+# References
+- [Bash Prompt HOWTO](http://www.tldp.org/HOWTO/Bash-Prompt-HOWTO/)
+
 
 # Tips
 ## How to modify command-line arguments in the script.
@@ -53,8 +60,6 @@ export PS1=$PS1_PREFIX$_Blue'\t '$_NC'[${PWD#${PWD%/*/*/*}/}]'$_Green'$(my_git_p
 [[ $_ != $0 ]] && echo "Script is being sourced" || echo "Script is a subshell"
 ```
 
-# Tools
-## shellcheck
 
-# References
-- [Bash Prompt HOWTO](http://www.tldp.org/HOWTO/Bash-Prompt-HOWTO/)
+# Examples
+* [Hello World](../hello-world/bash/hello-world.sh)

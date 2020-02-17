@@ -25,7 +25,7 @@ Official site: https://isocpp.org/
 
 
 # References
-- [C++ Core Guidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
+- [C++ Core Guidelines](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines), [_Korean version_](https://www.cppkorea.org/CppCoreGuidelines/)
     - [GSL: Guidelines support library](https://github.com/Microsoft/GSL)
 - [Boost](http://www.boost.org/) portable C++ source libraries
 - [C++ Reference](https://en.cppreference.com/) complete C++ language reference.
@@ -52,5 +52,6 @@ EOF
 ## [gdb] how to set source files
 - `set sysroot`
 - `set substitute-path`
+
 
 # Examples
