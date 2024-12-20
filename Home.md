@@ -10,4 +10,4 @@ Each page will contain the following information basically.
 * basic tips
 * basic examples
 
-Enjoy your activities!
+Enjoy your world!
